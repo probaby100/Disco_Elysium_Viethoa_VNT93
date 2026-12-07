@@ -1,0 +1,217 @@
+{
+  "credit_text": {
+    "line_1": "Việt Hóa bởi AI",
+    "line_2": "Hiệu chỉnh bởi VNT93",
+    "combined_multiline": "Việt Hóa bởi AI\nHiệu chỉnh bởi VNT93",
+    "rich_text_tmp": "<size=100%><color=#F4EFE4>Việt Hóa bởi AI</color></size>\n<size=82%><color=#E4CBA2>Hiệu chỉnh bởi VNT93</color></size>"
+  },
+  "textures_in_dist_logos": {
+    "disco_elysium_clean.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\disco_elysium_clean.png",
+      "target_bundle": "StreamingAssets/AssetBundles/Windows/shared/content.bundle",
+      "asset_name": "disco_elysium_clean",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "logo_optical_center_x_px": 982.0,
+      "credit_top_y_px": 772.0
+    },
+    "disco_elysium.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\disco_elysium.png",
+      "target_bundle": "StreamingAssets/AssetBundles/Windows/shared/content.bundle",
+      "asset_name": "disco_elysium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "logo_optical_center_x_px": 980.0,
+      "credit_top_y_px": 744.0
+    },
+    "logo-game.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\logo-game.png",
+      "target_asset": "sharedassets1.assets :: logo-game (Texture2D path_id=98, Sprite path_id=452)",
+      "resolution": [
+        1304,
+        496
+      ],
+      "logo_optical_center_x_px": 666.0,
+      "credit_top_y_px": 372.0,
+      "notes": "Exact 1304x496 drop-in replacement so existing Sprite rect (0,0,1304,496) works without resizing!"
+    },
+    "logo-game_extended.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\logo-game_extended.png",
+      "resolution": [
+        1304,
+        620
+      ],
+      "logo_optical_center_x_px": 668.0,
+      "credit_top_y_px": 454.0,
+      "notes": "Unscaled 1304x496 logo + 124px bottom extension for credit if resizing RectTransform sizeDelta to (1304, 620)."
+    },
+    "Splash.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\Splash.png",
+      "target_asset": "sharedassets0.assets :: Splash (Texture2D path_id=30, Sprite path_id=52)",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "logo_optical_center_x_px": 970.0,
+      "credit_top_y_px": 922.0,
+      "notes": "Initial level0 boot wait screen with centered DISCO ELYSIUM logo + Vietnamese credit in lower foreground."
+    },
+    "loading_credit_overlay.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\loading_credit_overlay.png",
+      "resolution": [
+        900,
+        160
+      ],
+      "optical_center_x_px": 450.0,
+      "notes": "Standalone transparent decal (`Việt Hóa bởi AI / Hiệu chỉnh bởi VNT93`) to attach as child UnityEngine.UI.Image underneath any logo RectTransform!"
+    },
+    "loading-panel.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\loading-panel.png",
+      "target_bundle": "StreamingAssets/AssetBundles/Windows/images/english",
+      "asset_name": "loading-panel",
+      "resolution": [
+        218,
+        39
+      ]
+    },
+    "saving-panel.png": {
+      "path": "C:\\Users\\tuyen\\.gemini\\antigravity\\scratch\\disco-elysium-viethoa\\03_fonts_and_logo\\dist\\logos\\saving-panel.png",
+      "target_bundle": "StreamingAssets/AssetBundles/Windows/images/english",
+      "asset_name": "saving-panel",
+      "resolution": [
+        218,
+        39
+      ]
+    }
+  },
+  "runtime_ui_injection_targets": [
+    {
+      "screen": "Initial Boot Wait Screen (Scene 0: level0)",
+      "parent_hierarchy": "Background",
+      "sprite_swap_target": "Background (UnityEngine.UI.Image, Sprite 'Splash')",
+      "replacement_png": "Splash.png",
+      "tmp_overlay_rect_transform": {
+        "anchor_min": [
+          0.5,
+          0.0
+        ],
+        "anchor_max": [
+          0.5,
+          0.0
+        ],
+        "pivot": [
+          0.5,
+          0.0
+        ],
+        "anchored_position": [
+          10.0,
+          42.0
+        ],
+        "size_delta": [
+          900.0,
+          130.0
+        ],
+        "alignment": "TextAlignmentOptions.Top",
+        "font_asset": "Dobra-Medium SDF",
+        "font_size": 28.0,
+        "character_spacing": 4.0,
+        "line_spacing": 8.0
+      }
+    },
+    {
+      "screen": "Pre-Menu / Async Loading Wait Screen (Scene 1: level1)",
+      "parent_hierarchy": "Canvas/No Truce Logo",
+      "parent_rect": {
+        "anchor_min": [
+          0.5,
+          0.5
+        ],
+        "anchor_max": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "anchored_position": [
+          -64.0,
+          32.0
+        ],
+        "size_delta": [
+          1302.0,
+          494.0
+        ]
+      },
+      "sprite_swap_target": "Canvas/No Truce Logo (UnityEngine.UI.Image, Sprite 'logo-game')",
+      "replacement_png": "logo-game.png",
+      "child_overlay_if_not_swapping_sprite": {
+        "name": "VietHoaCreditOverlay",
+        "parent": "Canvas/No Truce Logo",
+        "anchor_min": [
+          0.5,
+          0.0
+        ],
+        "anchor_max": [
+          0.5,
+          0.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "anchored_position": [
+          16.0,
+          36.0
+        ],
+        "size_delta": [
+          900.0,
+          150.0
+        ],
+        "note": "x=+16.0px relative to 1304px rect center shifts from geometric center (652) to logo optical center (668)!"
+      }
+    },
+    {
+      "screen": "Landing / Main Menu Title Logo (CityViewLandingPage & Menu Rock-in)",
+      "targets": [
+        "CityViewLandingPage/Background/Logo (sharedassets1 prefab, uses 'logo-game')",
+        "UI/Global UI Canvas/Global UI Fitter/Menu Rock-in/slideaway/zaum logo/DISCO ELYSIUM (level2)",
+        "ParallaxBG-diorama/discoelys (level3 LobbyView, SpriteRenderer)"
+      ],
+      "child_overlay_rect_transform": {
+        "anchor_min": [
+          0.5,
+          0.0
+        ],
+        "anchor_max": [
+          0.5,
+          0.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "anchored_position": [
+          16.0,
+          -8.0
+        ],
+        "size_delta": [
+          900.0,
+          150.0
+        ]
+      }
+    },
+    {
+      "screen": "In-Game Save/Area Loading Screen (level2 Loading Screen Panel & Pages.Common.LoadingPage)",
+      "targets": [
+        "UI/Global UI Canvas/Global UI Fitter/Loading Screen Panel",
+        "LoadingPage (MonoBehaviour Pages.Common.LoadingPage)"
+      ],
+      "recommended_hook": "On LoadingScreenPanel.OnEnable / LoadingPage.Show: ensure child 'VietHoaLogoCredit' (either Image with loading_credit_overlay.png or TextMeshProUGUI with Dobra-Medium SDF) is active and centered horizontally (anchorMin=anchorMax=(0.5, 0.5), pivot=(0.5, 1.0), anchoredPosition=(0, -210) below postcard/logo, or if logo is shown, directly beneath logo with +22px optical x-offset on 1920x1080 where cx=982)."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+================================================================================
+   DISCO ELYSIUM - THE FINAL CUT | BẢN VIỆT HÓA HỢP NHẤT v1.2.8 (BEPINEX 6 IL2CPP)
+   Việt Hóa bởi AI — Hiệu chỉnh bởi VNT93
+   Tích hợp trọn bộ 3 chế độ trong 1 gói duy nhất: TIẾNG VIỆT 100 | TIẾNG VIỆT 50 | ENGLISH
+================================================================================
+
+1. ĐẶC ĐIỂM BẢN HỢP NHẤT (v1.2.8)
+--------------------------------------------------------------------------------
+- CHỈ CẦN COPY 1 LẦN DUY NHẤT: Gói cài đặt đã tích hợp sẵn song song cả 3 chế độ:
+    1) TIẾNG VIỆT 100 : Việt hóa toàn bộ văn học (24 Kỹ năng, Tủ Tư Tưởng, Vật phẩm, Địa danh & Hội thoại).
+    2) TIẾNG VIỆT 50  : Dịch sâu hội thoại & dẫn chuyện — giữ nguyên thuật ngữ tiếng Anh (Skills, Thoughts, Items).
+    3) ENGLISH        : Ngôn ngữ Tiếng Anh nguyên bản của ZA/UM.
+- Mở game lần đầu tiên sau khi cài: Ngay khi qua hoạt cảnh mở đầu và vào tới Menu chính,
+  bảng chọn ngôn ngữ sẽ tự động hiện lên 1 lần duy nhất để bạn chọn chuột giữa 3 chế độ,
+  sau đó tự lưu lại cho tất cả những lần mở game hôm sau (không hỏi lại nữa)!
+- Kiến trúc BepInEx 6 IL2CPP (đã biên dịch sẵn 122 thư viện Interop offline, vào game tức thì,
+  KHÔNG cần kết nối mạng, KHÔNG ghi đè hay chỉnh sửa bất kỳ tệp `.assets` / `.bundle` gốc nào của game!).
+- Tích hợp trọn vẹn bộ 7 Font gốc độc quyền của ZA/UM (SinaNova, Dobra, CoreSansES) đủ 134/134 ký tự
+  Tiếng Việt cho cả TextMeshPro SDF lẫn Legacy UI.Text.
+
+2. HƯỚNG DẪN CÀI ĐẶT (CHỈ 1 BƯỚC — CHÉP VÀO THƯ MỤC GAME LÀ CHƠI NGAY!)
+--------------------------------------------------------------------------------
+- Bước 1: Mở thư mục cài đặt chính của game Disco Elysium (nơi chứa tệp `disco.exe`).
+- Bước 2: Copy TOÀN BỘ các tệp và thư mục bên trong `Thư mục Việt Hóa`:
+    + `BepInEx\`
+    + `dotnet\`
+    + `winhttp.dll`
+    + `doorstop_config.ini`
+    + `.doorstop_version`
+  rồi dán (chép đè) trực tiếp vào thư mục chứa `disco.exe`.
+- Bước 3: Chạy `disco.exe` và thưởng thức ngay lập tức!
+
+3. CÁCH ĐỔI NGÔN NGỮ TRỰC QUAN NGAY TRONG LÚC CHƠI
+--------------------------------------------------------------------------------
+- Tổ hợp phím [Ctrl + F10] (bất kỳ lúc nào khi đang chơi):
+  -> Hiện cửa sổ chọn ngôn ngữ trực quan ngay giữa màn hình. Chỉ cần bấm chuột vào
+     `TIẾNG VIỆT 100`, `TIẾNG VIỆT 50` hoặc `ENGLISH` là game đổi chữ ngay lập tức,
+     tự lưu lại lựa chọn và tự đóng bảng để chơi tiếp liền mạch!
+- Mục [TÙY CHỌN -> CÀI ĐẶT -> NGÔN NGỮ]:
+  -> Chọn trực tiếp 1 trong 3 dòng `TIẾNG VIỆT 100` | `TIẾNG VIỆT 50` | `ENGLISH`.
+- Phím [Q] hoặc [L] gốc của game:
+  -> Lật đối chiếu nhanh tức thời 2 chiều giữa [Bản Tiếng Việt đang chọn <-> ENGLISH]
+     khi muốn liếc nhanh 1 câu thoại nguyên tác rồi bấm lại đọc tiếp.
+- Phím [F11]:
+  -> Nạp lại nóng (hot-reload) từ điển JSONL trong `Localization` mà không cần thoát game.
+
+4. TÙY CHỈNH & GỠ CÀI ĐẶT VỀ NGUYÊN BẢN 100%
+--------------------------------------------------------------------------------
+- Tệp cấu hình tự động lưu tại: `BepInEx\config\DiscoElysiumVietHoa.cfg`.
+- Gỡ cài đặt hoàn toàn về nguyên gốc 100%: Chỉ cần xóa `winhttp.dll`, `doorstop_config.ini`,
+  `.doorstop_version`, thư mục `dotnet` và thư mục `BepInEx`.
+================================================================================
