@@ -1,3 +1,11 @@
+=== Việt Hóa Disco Elysium — The Final Cut v2.0.1 (VNT93) ===
+- Rà soát 16 thấu kính đại từ xưng hô toàn kho 79.559 khóa đối chiếu trực tiếp cơ sở dữ liệu hệ thống Articy và 4 gói ngôn ngữ (DE/RU/JP/ZH).
+- Hiệu chỉnh đồng bộ 80 dòng trên cả TIẾNG VIỆT 100 & TIẾNG VIỆT 50:
+  * Khắc phục 51 câu bị số nhiều hóa/lệch vai từ đợt đối chiếu tiếng Nhật cũ khi Kim vắng mặt/nằm viện hoặc trong cảnh độc thoại/đối thoại 1-1.
+  * Sửa 8 câu vênh đại từ nội dòng tôi-mày tại Tòa án binh & Cuno.
+  * Chuẩn hóa thứ bậc gia đình anh em nhà Hardie (Tibbs là anh trai của Titus), vai vế tuổi tác và các cặp câu song sinh.
+
+=== BepInEx 6 IL2CPP Runtime Upstream Changelog ===
 79 changes since v6.0.0-pre.2
 
 Changelog (excluding merge commits):
